@@ -21,5 +21,5 @@ Buddy is the meta-agent that routes your questions to the right specialist. When
 
 ## Connected To
 
-- [googleadsagent.ai](https://googleadsagent.ai) — Production deployment
+- [ahmeego.com](https://ahmeego.com) — Production deployment
 - [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) — Documentation hub

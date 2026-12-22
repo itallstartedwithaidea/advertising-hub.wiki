@@ -1,6 +1,6 @@
 # Paid Media Division
 
-7 battle-tested agents backed by production tooling from [googleadsagent.ai](https://googleadsagent.ai).
+7 battle-tested agents backed by production tooling from [ahmeego.com](https://ahmeego.com).
 
 | Agent | Specialty |
 |-------|-----------|

@@ -57,4 +57,4 @@
 
 ### 🌐 Properties
 - [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com)
-- [googleadsagent.ai](https://googleadsagent.ai)
+- [ahmeego.com](https://ahmeego.com)

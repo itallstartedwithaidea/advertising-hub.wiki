@@ -22,9 +22,19 @@ Most advertising repos are platform-specific SDK libraries. The Advertising Hub 
 ## Connected Properties
 
 - [itallstartedwithaidea.com](https://www.itallstartedwithaidea.com) — Home base
-- [googleadsagent.ai](https://googleadsagent.ai) — Production multi-agent system (Simba, Nemo, Elsa, Baymax, Buddy)
+- [ahmeego.com](https://ahmeego.com) — Production multi-agent system (Simba, Nemo, Elsa, Baymax, Buddy)
 - [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp) — Live MCP server for Google Ads
 
 ## Credits
 
 Built by [John Williams](https://github.com/itallstartedwithaidea) — Senior Paid Media Specialist at Seer Interactive. Agent foundation from [The Agency](https://github.com/msitarzewski/agency-agents) by Michael Sitarzewski (MIT).
+
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. No API keys needed.
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
